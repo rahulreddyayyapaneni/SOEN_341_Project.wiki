@@ -17,6 +17,6 @@ User Stories:
 
 1. As a parent I want to check with the professor about the possible facilities that the school provides so that I can involve my children more into school activities.
 
-2. As a Parent i want to upload the required documents like doctor certificates regarding my Son/Daughters health conditions.
+2. As a Parent I want to upload the required documents like doctor certificates regarding my Son/Daughters health conditions.
 
-3. As a Parent i want know my children marks updates.
+3. As a Parent i want to know my children marks updates.
