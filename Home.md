@@ -19,4 +19,4 @@ User Stories:
 
 2. As a Parent I want to upload the required documents like doctor certificates regarding my Son/Daughters health conditions.
 
-3. As a Parent i want to know my children marks updates.
+3. As a Professor I need to upload or share students grades so that parent can track their son/daughter performance.
