@@ -15,7 +15,7 @@ MOM 11/09/2018
 
 User Stories:
 
-1. As a parent I want to check with the professor about the possible facilities that the school provides so that I can involve my children more into school activities.
+1. As a parent I want to check with the teacher about the possible facilities that the school provides so that I can involve my children more into school activities.
 
 2. As a parent I want to upload required documents regarding my son/daughter as requested by the teacher.
 
