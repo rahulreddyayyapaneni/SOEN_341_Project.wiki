@@ -20,3 +20,5 @@ User Stories:
 2. As a parent I want to upload required documents regarding my son/daughter as requested by the teacher.
 
 3. As a teacher I want to upload/share students grades so that parent can track their son/daughter performance.
+
+4. As a parent/teacher I want an interactive system so that it will be easy for communication.
