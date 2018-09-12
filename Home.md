@@ -8,10 +8,13 @@ The Project team Members.
 4.Alluri Sri Akhilvarma
 5.Nayana C
 
+Agenda for 11/09/2018
+1) Create repository.
+2) Figuring out the features for User stories.
+
 MOM 11/09/2018
-1) Create Repository.
-2) Selection of Environment.
-3) Selection of features for UserStories.
+1) Created the repository and added the collaborators.
+2) Figured the features to develop user stories.
 
 User Stories:
 
