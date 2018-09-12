@@ -17,6 +17,6 @@ User Stories:
 
 1. As a parent I want to check with the professor about the possible facilities that the school provides so that I can involve my children more into school activities.
 
-2. As a Parent I want to upload required documents regarding my Son/Daughter as requested by the teacher.
+2. As a Parent I want to upload required documents regarding my son/daughter as requested by the teacher.
 
 3. As a teacher I want to upload/share students grades so that parent can track their son/daughter performance.
