@@ -13,5 +13,7 @@ MOM 11/09/2018
 2) Selection of Environment.
 3) Selection of features for UserStories.
 
-UserStories:
+User Stories:
+
+1. As a parent I want to check with the professor about the possible facilities that the school provides so that I can involve my children more into school activities.
 
