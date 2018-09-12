@@ -2,7 +2,7 @@ Welcome to the SOEN_341_Project wiki!
 
 The Project team Members.
 
-1.NVS Pavan Sumanth Manda
+1.N V S Pavan Sumanth Manda
 2.Rahul Reddy Ayyapaneni
 3.Himalaya Yadav Reddiboina
 4.Alluri Sri Akhilvarma
